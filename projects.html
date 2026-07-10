@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dự án | Nguyễn Thị Hồng Hạnh</title>
+  <meta name="description" content="Danh sách dự án học tập và kinh doanh mẫu của Nguyễn Thị Hồng Hạnh.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="ảnh/Gemini_Generated_Image_cbr11qcbr11qcbr1.png">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Thanh điều hướng chính">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="ảnh/Gemini_Generated_Image_cbr11qcbr11qcbr1.png" alt="Logo Hồng Hạnh">
+        <span>Hồng Hạnh</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a class="active" href="projects.html">Dự án</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="container reveal">
+        <p class="eyebrow">Quản lý dự án</p>
+        <h1>Các dự án học tập và thực hành</h1>
+        <p>Danh sách dự án được trình bày theo dạng card, giúp theo dõi vai trò, kỹ năng sử dụng và trạng thái hoàn thành.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+          <article class="project-card reveal">
+            <div class="card-topline">
+              <span class="status done">Hoàn thành</span>
+              <span class="project-number">01</span>
+            </div>
+            <h2>Kế hoạch kinh doanh cửa hàng phụ kiện online</h2>
+            <p>Xây dựng mô hình kinh doanh cho cửa hàng phụ kiện hướng đến nhóm khách hàng học sinh, sinh viên.</p>
+            <dl class="project-meta">
+              <div>
+                <dt>Vai trò</dt>
+                <dd>Lập kế hoạch và phân tích khách hàng</dd>
+              </div>
+              <div>
+                <dt>Kỹ năng</dt>
+                <dd>Nghiên cứu thị trường, dự toán chi phí, marketing căn bản</dd>
+              </div>
+            </dl>
+            <button class="btn btn-secondary detail-btn" type="button" data-detail="Dự án tập trung vào lựa chọn sản phẩm, định giá, kênh bán hàng online và kế hoạch truyền thông trong 3 tháng đầu.">Xem chi tiết</button>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-topline">
+              <span class="status done">Hoàn thành</span>
+              <span class="project-number">02</span>
+            </div>
+            <h2>Phân tích thị trường đồ uống dành cho sinh viên</h2>
+            <p>Khảo sát hành vi tiêu dùng đồ uống quanh khu vực trường học và đề xuất cơ hội kinh doanh phù hợp.</p>
+            <dl class="project-meta">
+              <div>
+                <dt>Vai trò</dt>
+                <dd>Thu thập dữ liệu và tổng hợp insight</dd>
+              </div>
+              <div>
+                <dt>Kỹ năng</dt>
+                <dd>Khảo sát, phân tích dữ liệu, trình bày báo cáo</dd>
+              </div>
+            </dl>
+            <button class="btn btn-secondary detail-btn" type="button" data-detail="Dự án sử dụng bảng hỏi ngắn để tìm hiểu mức giá, hương vị yêu thích và thời điểm mua đồ uống của sinh viên.">Xem chi tiết</button>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-topline">
+              <span class="status progress">Đang hoàn thiện</span>
+              <span class="project-number">03</span>
+            </div>
+            <h2>Chiến dịch truyền thông cho thương hiệu cá nhân</h2>
+            <p>Lên ý tưởng nội dung, lịch đăng bài và thông điệp truyền thông cho một thương hiệu cá nhân sinh viên.</p>
+            <dl class="project-meta">
+              <div>
+                <dt>Vai trò</dt>
+                <dd>Định hướng nội dung và kế hoạch kênh</dd>
+              </div>
+              <div>
+                <dt>Kỹ năng</dt>
+                <dd>Content marketing, lập lịch, đo lường tương tác</dd>
+              </div>
+            </dl>
+            <button class="btn btn-secondary detail-btn" type="button" data-detail="Dự án hướng đến xây dựng hình ảnh cá nhân chuyên nghiệp, gần gũi và nhất quán trên mạng xã hội.">Xem chi tiết</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Đóng">×</button>
+      <h2 id="modalTitle">Chi tiết dự án</h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nguyễn Thị Hồng Hạnh. All rights reserved.</p>
+      <a href="mailto:hanh02022007@gmail.com">hanh02022007@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

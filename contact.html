@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ | Nguyễn Thị Hồng Hạnh</title>
+  <meta name="description" content="Thông tin liên hệ và form gửi tin nhắn cho Nguyễn Thị Hồng Hạnh.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="ảnh/Gemini_Generated_Image_cbr11qcbr11qcbr1.png">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Thanh điều hướng chính">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="ảnh/Gemini_Generated_Image_cbr11qcbr11qcbr1.png" alt="Logo Hồng Hạnh">
+        <span>Hồng Hạnh</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projects.html">Dự án</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a class="active" href="contact.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="container reveal">
+        <p class="eyebrow">Liên hệ</p>
+        <h1>Kết nối với Hồng Hạnh</h1>
+        <p>Gửi lời nhắn, trao đổi về học tập, dự án kinh doanh hoặc cơ hội hợp tác phù hợp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-info reveal">
+          <h2>Thông tin liên hệ</h2>
+          <ul class="info-list">
+            <li><strong>Nguyễn Thị Hồng Hạnh</strong></li>
+            <li><strong>SĐT:</strong> 0375987562</li>
+            <li><strong>Email:</strong> hanh02022007@gmail.com</li>
+          </ul>
+          <div class="social-links" aria-label="Liên kết mạng xã hội">
+            <a href="#" aria-label="Facebook placeholder">Facebook</a>
+            <a href="#" aria-label="LinkedIn placeholder">LinkedIn</a>
+            <a href="#" aria-label="GitHub placeholder">GitHub</a>
+          </div>
+        </aside>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <label for="name">Họ tên</label>
+            <input id="name" name="name" type="text" placeholder="Nhập họ tên của bạn" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="subject">Tiêu đề</label>
+            <input id="subject" name="subject" type="text" placeholder="Nội dung chính cần trao đổi" required>
+          </div>
+          <div class="form-row">
+            <label for="message">Nội dung</label>
+            <textarea id="message" name="message" rows="6" placeholder="Viết lời nhắn của bạn..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Gửi</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nguyễn Thị Hồng Hạnh. All rights reserved.</p>
+      <a href="mailto:hanh02022007@gmail.com">hanh02022007@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
